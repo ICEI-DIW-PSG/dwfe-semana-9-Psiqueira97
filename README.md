@@ -4,14 +4,16 @@ Nesta atividade, vamos montar um programa para praticar funções em JavaScript 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
+- Nome: Predro Siqueira Godinho
+- Matricula: 907982
 
 ## Prints do trabalho
 
 <<  COLOQUE A IMAGEM - TELA DE CARDS DE PRODUTOS - AQUI >>
+![alt text](<Tela Produtos.png>)
 
 <<  COLOQUE A IMAGEM - TELA DE DETALHE DO PRODUTO - AQUI >>
+![alt text](<Tela Detalhes.png>)
 
 <<  COLOQUE A IMAGEM - TELA DO CONSOLE - AQUI >>
-
+![alt text](<Tela Console.png>)
